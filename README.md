@@ -2,7 +2,7 @@
 
 Salamun alaikum wr,
 
-This is Saifullahi Salisu Muhammad Katsina aka SS Muhammad Katsina.
+This is Saifullahi Salisu Muhammad Katsina (SS Muhammad Katsina).
 
 🎓 I am a final-year Computer Science undergraduate and IDICE Advanced Cybersecurity trainee with over a decade of practical IT experience.
 
