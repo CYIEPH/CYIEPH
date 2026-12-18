@@ -1,10 +1,10 @@
-- 👋 Hi, I’m @CYIEPH
-- 👀 I’m interested in developing web development skills.
-- 🌱 I’m currently learning HTML and CSS.
-- 💞️ I’m looking to collaborate on any project that will help me develop my webdevelopment skills.
-- 📫 How to reach me ...
+## 👨‍💻 About Me
 
-<!---
-CYIEPH/CYIEPH is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Salamun alaikum wr,
+This is SS Muhammad Katsina.
+
+🎓 I am a final-year Computer Science undergraduate and IDICE Advanced Cybersecurity trainee with over a decade of practical IT experience.
+
+💻 My computing journey began long before my formal education, through graphics design, computer operations and IT support. Today, I am advancing my expertise in software engineering, systems programming and cybersecurity. 🔐
+
+🧠 A curious, analytical lifelong learner, I am passionate about understanding, building and securing computing systems while solving real-world problems through technology. 🚀
